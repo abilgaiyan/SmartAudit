@@ -1,0 +1,15 @@
+<Project>
+
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    <!-- Treat version conflicts as errors so downgrade bugs are caught early -->
+    <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
+  </PropertyGroup>
+
+  <ItemGroup Label="AI">
+  <PackageVersion Include="Microsoft.Extensions.AI" Version="10.5.1" />
+  <PackageVersion Include="Microsoft.Extensions.AI.Abstractions" Version="10.5.1" />
+  <PackageVersion Include="Microsoft.Extensions.AI.OpenAI" Version="10.5.1" />
+  <PackageVersion Include="OpenAI" Version="2.10.0" />
+</ItemGroup>
+</Project>

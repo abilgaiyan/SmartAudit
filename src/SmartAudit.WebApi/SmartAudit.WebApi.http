@@ -1,0 +1,6 @@
+@SmartAudit.WebApi_HostAddress = http://localhost:5262
+
+GET {{SmartAudit.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
